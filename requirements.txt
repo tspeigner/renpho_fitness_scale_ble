@@ -1,3 +1,3 @@
-renpho-escs20m==0.8.0
+renpho-escs20m @ git+https://github.com/tspeigner/renpho-escs20m@1a663ce87e70487dd317c70a11de6258551f18f0
 multi-user-scale-core==0.2.1
 ruff==0.6.2
